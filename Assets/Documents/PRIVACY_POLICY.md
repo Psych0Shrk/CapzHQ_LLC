@@ -1,7 +1,7 @@
 # CAPZ PRIVACY POLICY
 
 **Effective Date:** December 5, 2025
-**Last Updated:** October 20, 2026
+**Last Updated:** November 13, 2026
 
 Capz is a mobile and web platform operated by Capz HQ LLC, a Pennsylvania limited liability company ("we," "us," "our"). This Privacy Policy ("Policy") explains what information we collect when you use Capz, why we collect it, who we share it with, and the choices and rights you have.
 
@@ -39,7 +39,7 @@ Nothing in this Policy limits or waives any right you have under the privacy law
 |---|---|---|
 | Account identifiers | Email address (used to sign you in), username, display name, and — optionally — a phone number | Directly from you |
 | Profile information | Profile photo, organization affiliations you join, and your "searchable by name" preference (which controls whether admins can find you by your real name when building invite lists — see Section 6.2) | Directly from you |
-| User content | Messages and images you send in organization group chats and channels; polls you create and the options you vote for; events, invite lists, and event details you create; RSVP responses | Directly from you |
+| User content | Messages and images you send in organization group chats and channels; emoji reactions you add to messages; polls you create and the options you vote for; events, invite lists, and event details you create; RSVP responses | Directly from you |
 | Organization content | Organization name, description, and organization logo you upload as an admin | Directly from you |
 | Invite codes | Invite codes you generate as an admin (including the maximum number of times each may be used) and codes you redeem to join an organization or invite list | Directly from you |
 | Organization verification documents | Only if you create an organization: your full name, a school email, photos of the front and back of a photo ID, and proof of your organization membership (e.g. a chapter composite, membership card, or house record) (see Section 3.5) | Directly from you |
@@ -66,7 +66,7 @@ We authenticate you with a one-time code sent to your email address; we do not a
 
 | Category | Examples | Source |
 |---|---|---|
-| Device information | Device model, operating system, app version, and a push notification token (if you enable notifications) | Your device |
+| Device information | Device model, operating system, app version, and, if you enable notifications, a push notification token and your device's time-zone setting (for example, "America/New_York") | Your device |
 | Network information | IP address, coarse location inferred from IP (city/region level), connection type | Your device / our hosting provider |
 | Usage and activity data | Features accessed, session duration, in-app interactions | Your device |
 | Diagnostics | Crash reports and error logs | The mobile platform (Apple/Google) and our backend logs |
@@ -116,12 +116,12 @@ You can control cookies through your browser settings and clear local app storag
 | Purpose | What this covers |
 |---|---|
 | Providing Capz | Creating and authenticating your account, delivering messages, images, polls, events, and invitations, and operating the features you use |
-| Group chat functionality | Showing read status to senders, showing live typing indicators, ordering and syncing messages across your devices |
+| Group chat functionality | Showing read status to senders, showing live typing indicators, showing reactions and who added them, ordering and syncing messages across your devices |
 | Polls | Recording your vote, calculating totals, and displaying who selected each option to other members of that group chat |
 | Events and invitations | Delivering invitations, recording RSVPs, showing attendee lists to invitees, and managing invite lists |
 | Organization administration | Operating admin tools (roles, channels, invite codes, member management) and maintaining audit records of admin actions |
 | Organization verification | Reviewing documents you submit to verify an organization, confirm authorized membership, and prevent impersonation |
-| Communication | Sending sign-in codes and service messages, responding to support requests, delivering notifications you enabled and your in-app notification history |
+| Communication | Sending sign-in codes and service messages, responding to support requests, delivering notifications you enabled and your in-app notification history, and using your device's time-zone setting so that event times in notifications, and event-day reminders, follow your local time |
 | Operations and improvement | Debugging, diagnosing crashes, and understanding which features are used so we can fix problems |
 | Safety and security | Detecting and preventing fraud, abuse, spam, harassment, invite-code misuse, and unauthorized access; enforcing our Terms of Service |
 | Legal compliance | Meeting legal obligations, recording your acceptance of our legal documents, responding to lawful requests, establishing or defending legal claims |
@@ -152,6 +152,7 @@ Capz is a group communication product, so much of what you do is visible to othe
 - **Who can read a channel.** In an organization group chat, any member who can read the channel can open the channel name to see the list of other members who can also read it.
 - **Messages and images.** Anything you send in an organization group chat or channel is visible to every member of that group chat, including members who join later, and remains visible until it is deleted.
 - **Poll votes are not anonymous.** When you vote in a poll, your identity is recorded and displayed. Other members of that group chat can see your avatar next to the option you selected and can open a **Results** view that lists, by name or username, everyone who voted for each option. Vote totals update live. **Do not vote in a poll if you do not want other members to know how you voted.**
+- **Reactions are not anonymous.** When you react to a message, other members of that group chat can see your reaction and can open a list showing, by name or username, who reacted with each emoji. You can remove your own reaction at any time.
 - **Edits.** A message you edit is marked "(edited)" to other members; they see the current text, not your earlier version.
 - **Admin moderation.** An admin of a group chat can delete any member's message or image and edit any member's poll — not only their own. These actions are taken by your organization's admins, not by Capz.
 - **Read receipts.** Senders can see when their message has been read.
@@ -266,7 +267,7 @@ The rights described in Section 7 are available to all users. This section provi
 | Identifiers (email, username, display name, optional phone, IP address, device identifier, push token) | Yes | You; your device | Account creation, authentication, communication, security | Hosting, email, and push-notification providers |
 | Customer records (Cal. Civ. Code § 1798.80) | Yes | You | Account administration | Hosting provider |
 | Commercial information (purchase records) | No | — | — | — |
-| Internet/network activity (usage, diagnostics, message read status, poll votes, RSVP activity, notification history) | Yes | Your device; your use of Capz; mobile platform | Delivering Capz features, operations, debugging, security | Hosting provider; other users of the same group chat or event (see Section 6.2); mobile platform (crash reporting) |
+| Internet/network activity (usage, diagnostics, message read status, poll votes, reactions, RSVP activity, notification history, device time-zone setting) | Yes | Your device; your use of Capz; mobile platform | Delivering Capz features, operations, debugging, security | Hosting provider; other users of the same group chat or event (see Section 6.2); mobile platform (crash reporting) |
 | Geolocation | Coarse only (city/region inferred from IP; no GPS or precise location) | Derived from IP address | Security and fraud prevention | Hosting provider |
 | Audio, electronic, visual information | Images only (profile, group chat, event, and organization photos you upload); no audio or video | You | Delivering Capz features | Hosting provider; other users you sent them to |
 | Sensitive Personal Information | Photo ID (government identifier), full name, and school email — only if you create an organization; otherwise only if voluntarily included in content | You | Verifying organizations and preventing impersonation; operating the feature you used | Private storage (hosting provider) |
@@ -275,7 +276,7 @@ The rights described in Section 7 are available to all users. This section provi
 **Retention.** We retain each category only as long as reasonably necessary for the purpose it was collected. Our current criteria:
 
 - Account data — for the life of your account, then deleted within 30 days of account deletion
-- User content (messages, images, polls, events, invite lists) — until you delete it or delete your account, then removed from active systems within 30 days and from backups within 90 days, subject to Section 7.2
+- User content (messages, images, reactions, polls, events, invite lists) — until you delete it or delete your account, then removed from active systems within 30 days and from backups within 90 days, subject to Section 7.2
 - Poll votes — for the life of the poll's parent message
 - Read status, notification history, muting preferences, and your blocklist — for the life of your account, or until you unblock the user
 - Content reports and their evidence snapshots — 24 months, so repeat behaviour can be identified; the reporter's identity is unlinked if they delete their account
