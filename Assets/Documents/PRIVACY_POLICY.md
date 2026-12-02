@@ -1,7 +1,7 @@
 # CAPZ PRIVACY POLICY
 
 **Effective Date:** December 5, 2025
-**Last Updated:** November 13, 2026
+**Last Updated:** December 1, 2026
 
 Capz is a mobile and web platform operated by Capz HQ LLC, a Pennsylvania limited liability company ("we," "us," "our"). This Privacy Policy ("Policy") explains what information we collect when you use Capz, why we collect it, who we share it with, and the choices and rights you have.
 
@@ -38,10 +38,10 @@ Nothing in this Policy limits or waives any right you have under the privacy law
 | Category | Examples | Source |
 |---|---|---|
 | Account identifiers | Email address (used to sign you in), username, display name, and — optionally — a phone number | Directly from you |
-| Profile information | Profile photo, organization affiliations you join, and your "searchable by name" preference (which controls whether admins can find you by your real name when building invite lists — see Section 6.2) | Directly from you |
-| User content | Messages and images you send in organization group chats and channels; emoji reactions you add to messages; polls you create and the options you vote for; events, invite lists, and event details you create; RSVP responses | Directly from you |
+| Profile information | Profile photo, organization affiliations you join, and your "searchable by name" preference (which controls whether people adding you to an invite list or inviting you to an event can find you by your real name — see Section 6.2) | Directly from you |
+| User content | Messages and images you send in organization group chats and channels; emoji reactions you add to messages; messages you pin or unpin; reminders you send about your own messages (admins only); polls you create and the options you vote for; events, invite lists, and event details you create; people you add to invite lists; RSVP responses | Directly from you |
 | Organization content | Organization name, description, and organization logo you upload as an admin | Directly from you |
-| Invite codes | Invite codes you generate as an admin (including the maximum number of times each may be used) and codes you redeem to join an organization or invite list | Directly from you |
+| Invite codes | Organization invite codes you generate as an admin, invite-list codes you generate as a member of an organization (including the maximum number of times each may be used), and codes you redeem to join an organization or invite list | Directly from you |
 | Organization verification documents | Only if you create an organization: your full name, a school email, photos of the front and back of a photo ID, and proof of your organization membership (e.g. a chapter composite, membership card, or house record) (see Section 3.5) | Directly from you |
 | Support communications | Inquiries, correspondence, and attachments you send us | Directly from you |
 
@@ -54,10 +54,10 @@ We authenticate you with a one-time code sent to your email address; we do not a
 | Messaging activity | Which messages you have read, when you last read a group chat, and delivery/read status shown to the sender ("read receipts") | Your use of the app |
 | Real-time presence | Typing status, transmitted live to other members of a group chat while you are composing a message and not stored afterward | Your use of the app |
 | Poll participation | Which option you selected in a poll, recorded against your account so results can be displayed | Your use of the app |
-| Event participation | Event invitations you receive, your RSVP, and which invite lists you belong to | Your use of the app |
+| Event participation | Event invitations you receive, your RSVP, which invite lists you belong to, and who added you to each list (if you joined with an invite-list code, the member who created that code) | Your use of the app |
 | Notification history | A record of in-app notifications sent to you (new messages, event invitations, event reminders, organization invitations, role changes) and whether you have read them | Our systems |
 | Administrative audit records | Actions taken by organization admins — such as role changes, channel configuration, member removal, and invite creation — logged for accountability | Our systems |
-| Legal acceptance records | Which version of this Policy, the Terms of Service, and the EULA you accepted, and when | Our systems |
+| Legal acceptance records | Which version of this Policy, the Terms of Service, and the EULA you accepted, and when, and when you confirmed that you are 18 or older | Our systems |
 | Muting and notification preferences | Group chats you have muted and the notification categories you have enabled | Directly from you |
 | Blocks | The list of users you have blocked. This list is visible only to you — we never tell someone that they have been blocked, and you cannot see who has blocked you | Directly from you |
 | Reports | When you report a message or a user: the reason you selected, any details you add, who you reported, and a copy of the reported content (kept so it survives deletion). Reports are visible only to Capz staff — never to other users, and never to the person reported | Directly from you |
@@ -81,9 +81,9 @@ The following are accessed only after you grant permission through your device's
 - **Camera** — to take a photo to send in a group chat, to set as a profile or organization image, or to photograph organization verification documents
 - **Notifications** — to deliver push notifications you have enabled
 
-**Capz does not request access to your photo library at all.** When you choose an existing image, Capz hands you your operating system's own picker (the iOS photo picker or the Android photo picker), which runs outside Capz. Capz receives only the specific image you tap and never gains access to the rest of your library — so there is no library permission to grant, and none to revoke. Capz does not request photo location metadata.
+**Capz never reads or browses your photo library.** When you choose an existing image, Capz hands you your operating system's own picker (the iOS photo picker or the Android photo picker), which runs outside Capz. Capz receives only the specific image you tap and never gains access to the rest of your library. Capz does not request photo location metadata.
 
-Capz does not ask for permission to **write** to your photo library, because Capz cannot save images to your device. Capz does not request access to your microphone, your contacts, your calendar, your precise (GPS) location, or your health data.
+**Saving photos.** You can save any photo you can see in Capz to your device. Before your first save, Capz asks for your permission: on iPhone, through Apple's "add photos only" permission, which lets Capz add the photos you save without seeing the rest of your library; on Android 10 and earlier, through Android's storage permission; and on Android 11 and later, which has no permission for adding photos, Capz asks you itself. Capz adds only the photos you choose to save, and you can turn off the iPhone or Android permission at any time in your device settings. Capz does not request access to your microphone, your contacts, your calendar, your precise (GPS) location, or your health data.
 
 ### 3.5 Sensitive Personal Data
 
@@ -116,12 +116,12 @@ You can control cookies through your browser settings and clear local app storag
 | Purpose | What this covers |
 |---|---|
 | Providing Capz | Creating and authenticating your account, delivering messages, images, polls, events, and invitations, and operating the features you use |
-| Group chat functionality | Showing read status to senders, showing live typing indicators, showing reactions and who added them, ordering and syncing messages across your devices |
+| Group chat functionality | Showing read status to senders, showing live typing indicators, showing reactions and who added them, showing pinned messages, ordering and syncing messages across your devices |
 | Polls | Recording your vote, calculating totals, and displaying who selected each option to other members of that group chat |
-| Events and invitations | Delivering invitations, recording RSVPs, showing attendee lists to invitees, and managing invite lists |
+| Events and invitations | Delivering invitations, recording RSVPs, showing everyone who can see an event who is going, who is not going, and who has not responded, and managing invite lists, including who added each person |
 | Organization administration | Operating admin tools (roles, channels, invite codes, member management) and maintaining audit records of admin actions |
 | Organization verification | Reviewing documents you submit to verify an organization, confirm authorized membership, and prevent impersonation |
-| Communication | Sending sign-in codes and service messages, responding to support requests, delivering notifications you enabled and your in-app notification history, and using your device's time-zone setting so that event times in notifications, and event-day reminders, follow your local time |
+| Communication | Sending sign-in codes and service messages, responding to support requests, delivering notifications you enabled (including reminders an admin sends about a message in a group chat you can read) and your in-app notification history, and using your device's time-zone setting so that event times in notifications, and event-day reminders, follow your local time |
 | Operations and improvement | Debugging, diagnosing crashes, and understanding which features are used so we can fix problems |
 | Safety and security | Detecting and preventing fraud, abuse, spam, harassment, invite-code misuse, and unauthorized access; enforcing our Terms of Service |
 | Legal compliance | Meeting legal obligations, recording your acceptance of our legal documents, responding to lawful requests, establishing or defending legal claims |
@@ -146,30 +146,34 @@ Service Providers are bound by written contracts that limit them to processing d
 
 Capz is a group communication product, so much of what you do is visible to other people by design. **Please read this section before posting.** The following are visible to others:
 
-- **Your public identity.** To people outside your organizations, you are only ever your **username** and profile photo — your real (display) name is not shown to them, and it is not returned by search to them.
+- **Your public identity.** To people outside your organizations, you are only ever your **username** and profile photo — your real (display) name is not shown to them, and search does not return it to them unless you turn on "searchable by name" (see below).
 - **Your real name within your organizations.** Members of an organization you belong to see your real (display) name, in the member roster, beside your messages in that organization's group chats, in event attendee lists, and in the text of push notifications about your messages. This applies to everyone in those organizations and does not depend on any setting. If you do not want other members to see your real name, set your display name to something you are comfortable with them seeing.
-- **The "searchable by name" setting** controls something narrower: whether an admin can **find** you by typing your real name when building an invite list or sending event invitations. With it off, admins can search for you only by username. It does not hide your name from the members of organizations you have joined.
-- **Who can read a channel.** In an organization group chat, any member who can read the channel can open the channel name to see the list of other members who can also read it.
+- **The "searchable by name" setting** controls something narrower: whether people searching for someone to add to an invite list or to invite to an event — an organization's admins, and members adding people to their organization's invite lists — can **find** you by typing your real name. With it on, your real name also appears to them in those search results. With it off, they can search for you only by username and see only your username. It does not hide your name from the members of organizations you have joined.
+- **Who can read a channel.** In an organization group chat, any member who can read the channel can open the channel name to see the list of other members who can also read it, and can open any of their profiles from that list.
+- **Your profile page.** People who can open your profile — from a group chat or from an organization's member lists — see your username, profile photo, a Greek-member badge if it applies, when you joined Capz, and the organizations you both belong to. Members of your organizations also see your real name there.
 - **Messages and images.** Anything you send in an organization group chat or channel is visible to every member of that group chat, including members who join later, and remains visible until it is deleted.
 - **Poll votes are not anonymous.** When you vote in a poll, your identity is recorded and displayed. Other members of that group chat can see your avatar next to the option you selected and can open a **Results** view that lists, by name or username, everyone who voted for each option. Vote totals update live. **Do not vote in a poll if you do not want other members to know how you voted.**
 - **Reactions are not anonymous.** When you react to a message, other members of that group chat can see your reaction and can open a list showing, by name or username, who reacted with each emoji. You can remove your own reaction at any time.
 - **Edits.** A message you edit is marked "(edited)" to other members; they see the current text, not your earlier version.
 - **Admin moderation.** An admin of a group chat can delete any member's message or image and edit any member's poll — not only their own. These actions are taken by your organization's admins, not by Capz.
+- **Pinned messages.** Anyone who can post in a group chat can pin or unpin a message there. Every member who can read that group chat can see which messages are pinned, both in the chat and in its Pinned list, along with each message's sender and when it was sent.
+- **Reminders.** An admin can send a reminder about a message they posted in a group chat. Everyone else who can read that group chat, has not muted it, and has group chat notifications turned on receives a push notification showing the admin's name and a preview of the message. A reminder can be sent about the same message at most once an hour.
 - **Read receipts.** Senders can see when their message has been read.
 - **Typing indicators.** Other members of a group chat can see that you are typing, in real time, while you compose a message.
-- **Events, RSVPs, and attendee lists.** Events you create are visible to the people invited to them. Your RSVP and your presence on an attendee list are visible to the event's organizers and, depending on the event, to other invitees.
-- **Invite lists.** Being added to an invite list is visible to the organization's admins and to anyone permitted to manage that list.
+- **Events, RSVPs, and attendee lists.** Events you create are visible to the people invited to them. Everyone who can see an event — its organizers and everyone invited to it — can see who is going, who is not going, and who has not responded yet, and these lists update live. People who share an organization with you see your real name there; everyone else sees only your username and profile photo.
+- **Invite lists.** If you are on an organization's invite list, that organization's admins and members can see that you are on it. Members of the organization can add people to its invite lists; its admins, and the member who added you (or who created the code you used to join), can remove you. You can see the invite lists you are on — each list's name and its organization's name — under Home → Invite Lists, and leave any of them at any time. Leaving a list does not cancel event invitations you have already received through it.
+- **Invite codes show the organization's name.** A code copied in Capz begins with the organization's name, so anyone the code is shared with can see which organization it is for.
 - **Cross-organization invitations.** An admin may invite an entire other organization to an event. If you are a member of an invited organization, your public identity and RSVP become visible to that event's organizers and invitees, who may belong to a different organization from yours.
 - **Organization membership and roles.** Your membership in an organization and your role within it are visible to other members of that organization.
 - **Organization branding.** An organization's name and logo, uploaded by its admins, are visible to users across Capz — including in lists shown to people outside the organization, such as when another organization is choosing which organizations to invite to an event.
 
-Verification documents, your email address, your phone number, your blocklist, and your notification and privacy settings are **never** visible to other users.
+Verification documents, your email address, your phone number, your blocklist, and your notification settings are **never** visible to other users.
 
 **Blocking.** You can block another user from their profile. Blocking hides that person's messages from the group chats *you* view. It is private and one-directional: the blocked person is not notified, their own view of the group chat is unchanged, and they can still see and reply to messages you send. Blocking is a personal visibility filter, not a restriction on the other person, and it is not a substitute for reporting conduct that violates our Terms of Service.
 
 ### 6.3 Content Others Save or Copy
 
-Capz gives recipients **no way to save or share an image** you sent: images are view-only inside the app, with no download and no share action. But no app can prevent someone taking a screenshot or photographing their screen, and **we have no control over what a recipient does with content once they have received it.** Deleting content in Capz does not remove copies that others have already captured. Share only what you are comfortable having outside your control.
+**Anyone who can see an image you send in Capz can save it to their device**, including images sent before December 1, 2026. Capz has no share action, but a saved image, like a screenshot or a photo of a screen, is outside Capz, and **we have no control over what a recipient does with content once they have received it.** Deleting content in Capz does not remove copies that others have already saved or captured. Share only what you are comfortable having outside your control.
 
 ### 6.4 Legal and Regulatory Disclosure
 
@@ -267,7 +271,7 @@ The rights described in Section 7 are available to all users. This section provi
 | Identifiers (email, username, display name, optional phone, IP address, device identifier, push token) | Yes | You; your device | Account creation, authentication, communication, security | Hosting, email, and push-notification providers |
 | Customer records (Cal. Civ. Code § 1798.80) | Yes | You | Account administration | Hosting provider |
 | Commercial information (purchase records) | No | — | — | — |
-| Internet/network activity (usage, diagnostics, message read status, poll votes, reactions, RSVP activity, notification history, device time-zone setting) | Yes | Your device; your use of Capz; mobile platform | Delivering Capz features, operations, debugging, security | Hosting provider; other users of the same group chat or event (see Section 6.2); mobile platform (crash reporting) |
+| Internet/network activity (usage, diagnostics, message read status, poll votes, reactions, pinned messages, RSVP activity, invite-list membership, notification history, device time-zone setting) | Yes | Your device; your use of Capz; mobile platform | Delivering Capz features, operations, debugging, security | Hosting provider; other users of the same group chat, event, or organization (see Section 6.2); mobile platform (crash reporting) |
 | Geolocation | Coarse only (city/region inferred from IP; no GPS or precise location) | Derived from IP address | Security and fraud prevention | Hosting provider |
 | Audio, electronic, visual information | Images only (profile, group chat, event, and organization photos you upload); no audio or video | You | Delivering Capz features | Hosting provider; other users you sent them to |
 | Sensitive Personal Information | Photo ID (government identifier), full name, and school email — only if you create an organization; otherwise only if voluntarily included in content | You | Verifying organizations and preventing impersonation; operating the feature you used | Private storage (hosting provider) |
@@ -281,7 +285,7 @@ The rights described in Section 7 are available to all users. This section provi
 - Read status, notification history, muting preferences, and your blocklist — for the life of your account, or until you unblock the user
 - Content reports and their evidence snapshots — 24 months, so repeat behaviour can be identified; the reporter's identity is unlinked if they delete their account
 - Typing status — transient; broadcast in real time and not stored
-- Invite codes — until revoked, exhausted, or the organization or invite list is deleted
+- Invite codes — a code stops working 24 hours after it is created (organization codes) or 48 hours after it is created (invite-list codes), or sooner once its use limit is reached; the record of the code is kept until the organization or invite list is deleted
 - Organization audit logs — 24 months
 - Security and access logs — 12 months
 - Diagnostics and crash data — 90 days
@@ -424,7 +428,7 @@ Capz is intended for individuals **18 years of age or older**. Before we send a 
 
 **Creating an organization requires you to be 18 years of age or older.** Because organization creation involves uploading identity and organization documents, you must affirm that you are at least 18 before you can submit those documents. We do not knowingly collect identity documents from anyone under 18.
 
-We do not collect date of birth; eligibility is based on that affirmation at sign-in and on the age rating of the app store from which you downloaded Capz. We do not knowingly collect Personal Data from anyone under 18. If we learn that we have collected Personal Data from someone under 18, we will delete the account and associated data promptly, typically within 30 days, and will not use that data for any purpose in the interim.
+We do not collect date of birth; eligibility is based on that affirmation at sign-in, which we record together with the time it was made, and on the age rating of the app store from which you downloaded Capz. We do not knowingly collect Personal Data from anyone under 18. If we learn that we have collected Personal Data from someone under 18, we will delete the account and associated data promptly, typically within 30 days, and will not use that data for any purpose in the interim.
 
 If you believe a minor has provided us Personal Data, contact us at `support@capzhq.com` and we will investigate.
 
